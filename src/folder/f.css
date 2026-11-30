@@ -1,0 +1,30 @@
+.container{
+   text-align: center;
+   font: 100;
+   color:white;
+}
+/* .horizontal-gates{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 200px;
+    text-align: center;
+}
+.horizontal-gates button{
+    width: 150px;
+    color: black;
+    background-color: yellowgreen;
+} */
+h1.container{
+    color: red;
+    font: 100;
+    font-style: italic ;
+    text-shadow: rgb(233, 240, 240);
+}
+.button{
+    flex-direction: column;
+    gap: 10px;
+    width: auto;
+    text-align: center;
+    color: blue;
+}
